@@ -1,0 +1,311 @@
+{
+  "capturedFrom": "https://nextpew.com/michigan/west-michigan/parish/st-michael-the-archangel-muskegon/",
+  "capturedOn": "2026-12-05",
+  "note": "The 'record' object is the public page payload (script#hh-data, type application/json) for this parish, with regional town/ZIP indexes and a contact address omitted. Keys are documented in SCHEMA.md. Times in the payload are minutes from local midnight.",
+  "record": {
+    "tz": "America/Detroit",
+    "tzl": "ET",
+    "tzn": "Eastern",
+    "rn": "West Michigan",
+    "base": "/michigan/west-michigan",
+    "sn": "NextPew",
+    "parishes": [
+      {
+        "n": "St. Michael the Archangel",
+        "s": "st-michael-the-archangel-muskegon",
+        "c": "Muskegon",
+        "a": "Muskegon",
+        "co": "Muskegon",
+        "ad": "1716 Sixth St., Muskegon, MI 49441",
+        "u": "/michigan/west-michigan/parish/st-michael-the-archangel-muskegon/",
+        "w": 0,
+        "sd": "2026-12-06",
+        "ph": "tel:2317223071",
+        "lat": 43.23418,
+        "lon": -86.24839,
+        "gp": 0
+      }
+    ],
+    "events": [
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 0,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "mass",
+        "d": 0,
+        "s": 540,
+        "e": null,
+        "n": "",
+        "l": "en",
+        "mt": "sunday"
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 1,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 2,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "confession",
+        "d": 2,
+        "s": 1020,
+        "e": null,
+        "n": "",
+        "cancelled": [
+          "2026-11-10"
+        ]
+      },
+      {
+        "p": 0,
+        "k": "mass",
+        "d": 2,
+        "s": 1080,
+        "e": null,
+        "n": "",
+        "cancelled": [
+          "2026-11-10"
+        ],
+        "l": "en",
+        "mt": "weekday"
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 3,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 4,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 5,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      },
+      {
+        "p": 0,
+        "k": "mass",
+        "d": 5,
+        "s": 510,
+        "e": null,
+        "n": "",
+        "cancelled": [
+          "2026-11-13"
+        ],
+        "l": "en",
+        "mt": "weekday"
+      },
+      {
+        "p": 0,
+        "k": "confession",
+        "d": 5,
+        "s": 540,
+        "e": 570,
+        "n": "",
+        "cancelled": [
+          "2026-11-13"
+        ]
+      },
+      {
+        "p": 0,
+        "k": "adoration",
+        "d": 6,
+        "s": 360,
+        "e": 1080,
+        "n": "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+      }
+    ],
+    "holydays": [
+      {
+        "date": "2026-11-01",
+        "name": "All Saints",
+        "ob": false,
+        "note": "Falls on a Sunday in 2026, so the regular Sunday (and Saturday vigil) Masses are the All Saints Masses. No separate obligation.",
+        "status": "sunday",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Souls",
+        "ob": false,
+        "note": "Commemoration of All the Faithful Departed. Not a holy day of obligation.",
+        "status": "listed",
+        "n": 8,
+        "t": []
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Immaculate Conception",
+        "ob": true,
+        "note": "Holy day of obligation (Tuesday in 2026).",
+        "status": "pending",
+        "n": 14,
+        "t": [
+          {
+            "p": 0,
+            "k": "mass",
+            "s": 1080
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "name": "Christmas Eve",
+        "ob": false,
+        "note": "Vigil Masses on Christmas Eve fulfill the Christmas obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas",
+        "ob": true,
+        "note": "Solemnity of the Nativity of the Lord. Holy day of obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-01-01",
+        "name": "Mary, Mother of God",
+        "ob": true,
+        "note": "Solemnity of Mary, the Holy Mother of God. Holy day of obligation (Friday in 2027).",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Holy Thursday",
+        "ob": false,
+        "note": "Thursday of the Lord's Supper. The Evening Mass of the Lord's Supper begins the Easter Triduum. Not a holy day of obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday",
+        "ob": false,
+        "note": "Friday of the Passion of the Lord. No Mass is celebrated on Good Friday; parishes hold the Celebration of the Lord's Passion instead. A day of fasting and abstinence. Not a holy day of obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-03-27",
+        "name": "Holy Saturday",
+        "ob": false,
+        "note": "No Mass during the day. The Easter Vigil is celebrated after nightfall on Holy Saturday night and fulfills the Easter obligation. Holy Saturday itself is not a holy day of obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-05-09",
+        "name": "Ascension",
+        "ob": false,
+        "note": "The Province of Detroit moves the Ascension from Thursday, May 6 to the Seventh Sunday of Easter, so the regular Sunday (and Saturday vigil) Masses are the Ascension Masses. No separate obligation.",
+        "status": "sunday",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Assumption",
+        "ob": false,
+        "note": "Falls on a Sunday in 2027, so the regular Sunday (and Saturday vigil) Masses are the Assumption Masses. No separate obligation.",
+        "status": "sunday",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints",
+        "ob": false,
+        "note": "Falls on a Monday in 2027. In the US, when Jan 1, Aug 15 or Nov 1 falls on a Saturday or Monday, the obligation to attend Mass is lifted. Masses are still celebrated.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-11-02",
+        "name": "All Souls",
+        "ob": false,
+        "note": "Commemoration of All the Faithful Departed. Not a holy day of obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Immaculate Conception",
+        "ob": true,
+        "note": "Holy day of obligation (Wednesday in 2027).",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-12-24",
+        "name": "Christmas Eve",
+        "ob": false,
+        "note": "Vigil Masses on Christmas Eve fulfill the Christmas obligation.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas",
+        "ob": true,
+        "note": "Solemnity of the Nativity of the Lord. Holy day of obligation (Saturday in 2027). Christmas Masses don't count for Sunday, December 26; that Sunday's obligation still applies.",
+        "status": "pending",
+        "n": 0,
+        "t": []
+      }
+    ]
+  },
+  "sourcesFromPage": {
+    "sourceDate": "2026-12-06",
+    "website": "https://saintmichaelsmuskegon.com/",
+    "sourceLinks": [
+      "https://saintmichaelsmuskegon.com/schedules/",
+      "https://saintmichaelsmuskegon.com/wp-content/uploads/2026/10/2026-11-01.pdf"
+    ],
+    "bulletinsIndex": "https://saintmichaelsmuskegon.com/bulletins/",
+    "howWeChecked": "Dec 6, 2026 bulletin and the schedules page posted December 2, 2026 both print the Divine Mercy Chapel as open 6:00 a.m. to 6:00 p.m. every day. December 8 at 6:00 PM is the standing Tuesday Mass.",
+    "quotedLines": [
+      "Divine Mercy Chapel. Now located in the former school building. Open 6:00 a.m. to 6:00 p.m. every day. Call the office to claim a key fob to enter, or visit during Office hours."
+    ]
+  }
+}
